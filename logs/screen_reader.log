@@ -1,0 +1,593 @@
+2025-09-21 20:59:24,913 - __main__ - INFO - ==================================================
+2025-09-21 20:59:24,914 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 20:59:24,914 - __main__ - INFO - ==================================================
+2025-09-21 20:59:24,914 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 20:59:24,915 - __main__ - ERROR - Missing dependencies:
+- Tesseract OCR (install from https://github.com/tesseract-ocr/tesseract)
+2025-09-21 20:59:33,260 - __main__ - INFO - AI Screen Reader Exiting
+2025-09-21 20:59:56,868 - __main__ - INFO - ==================================================
+2025-09-21 20:59:56,868 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 20:59:56,868 - __main__ - INFO - ==================================================
+2025-09-21 20:59:56,868 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 20:59:57,373 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 20:59:57,738 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 20:59:57,738 - __main__ - INFO - Application initialized successfully
+2025-09-21 20:59:57,739 - __main__ - INFO - Starting GUI...
+2025-09-21 20:59:57,739 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 21:03:18,548 - __main__ - INFO - ==================================================
+2025-09-21 21:03:18,548 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 21:03:18,549 - __main__ - INFO - ==================================================
+2025-09-21 21:03:18,549 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 21:03:19,031 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 21:03:19,398 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 21:03:19,398 - __main__ - INFO - Application initialized successfully
+2025-09-21 21:03:19,398 - __main__ - INFO - Starting GUI...
+2025-09-21 21:03:19,398 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 21:04:47,402 - __main__ - INFO - ==================================================
+2025-09-21 21:04:47,402 - __main__ - INFO - AI Screen Reader Starting (with Demo Mode)
+2025-09-21 21:04:47,402 - __main__ - INFO - ==================================================
+2025-09-21 21:04:47,402 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 21:04:47,792 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 21:04:48,150 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 21:04:49,319 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-21 21:04:49,319 - openai._base_client - INFO - Retrying request to /chat/completions in 0.378115 seconds
+2025-09-21 21:04:49,920 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-21 21:04:49,920 - openai._base_client - INFO - Retrying request to /chat/completions in 0.820904 seconds
+2025-09-21 21:04:50,968 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-21 21:04:51,319 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2025-09-21 21:04:51,320 - __main__ - WARNING - No working API providers found. Starting in demo mode.
+2025-09-21 21:05:00,611 - __main__ - INFO - AI Screen Reader Exiting
+2025-09-21 21:30:11,032 - __main__ - INFO - ==================================================
+2025-09-21 21:30:11,032 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 21:30:11,032 - __main__ - INFO - ==================================================
+2025-09-21 21:30:11,032 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 21:30:11,549 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 21:30:11,921 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 21:30:11,921 - ai_integration - INFO - Google Gemini initialized
+2025-09-21 21:30:11,921 - __main__ - INFO - Application initialized successfully
+2025-09-21 21:30:11,921 - __main__ - INFO - Starting GUI...
+2025-09-21 21:30:11,922 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 21:31:27,212 - gui - INFO - Screen reading started
+2025-09-21 21:31:27,213 - automation_engine - INFO - Starting automation loop
+2025-09-21 21:31:27,213 - automation_engine - INFO - Automation engine started with 30s interval
+2025-09-21 21:31:27,293 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:31:30,336 - ocr_processor - INFO - Extracted 1160 characters of text
+2025-09-21 21:31:30,354 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:31:30,361 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:31:31,059 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-21 21:31:31,060 - openai._base_client - INFO - Retrying request to /chat/completions in 0.468695 seconds
+2025-09-21 21:31:31,838 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-21 21:31:31,838 - openai._base_client - INFO - Retrying request to /chat/completions in 0.791134 seconds
+2025-09-21 21:31:32,923 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-21 21:31:32,924 - automation_engine - INFO - Got answer for: Oia@epefon(oe!+O16O!Ho!Ow!oe1Oo!Ga!Go!oe!Ov!Qo!OO!...
+2025-09-21 21:32:03,533 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:32:05,623 - ocr_processor - INFO - Extracted 872 characters of text
+2025-09-21 21:32:05,636 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:32:05,644 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:32:06,422 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-21 21:32:06,423 - openai._base_client - INFO - Retrying request to /chat/completions in 0.438101 seconds
+2025-09-21 21:32:07,128 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-21 21:32:07,128 - openai._base_client - INFO - Retrying request to /chat/completions in 0.877102 seconds
+2025-09-21 21:32:08,313 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-21 21:32:08,315 - automation_engine - INFO - Got answer for: OEG@e1Oe)O5/OO!916O!9O1Oo!Oe1Oe!Qo!Geo!oe I@o!1Go!...
+2025-09-21 21:32:14,215 - gui - INFO - Screen reading stopped
+2025-09-21 21:32:14,235 - automation_engine - INFO - Automation loop ended
+2025-09-21 21:32:14,247 - automation_engine - WARNING - Automation engine is not running
+2025-09-21 21:32:19,217 - automation_engine - INFO - Automation engine stopped
+2025-09-21 21:32:31,296 - __main__ - INFO - ==================================================
+2025-09-21 21:32:31,296 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 21:32:31,297 - __main__ - INFO - ==================================================
+2025-09-21 21:32:31,297 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 21:32:31,779 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 21:32:32,141 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 21:32:32,141 - ai_integration - INFO - Google Gemini initialized
+2025-09-21 21:32:32,142 - __main__ - INFO - Application initialized successfully
+2025-09-21 21:32:32,142 - __main__ - INFO - Starting GUI...
+2025-09-21 21:32:32,142 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 21:33:31,948 - gui - INFO - Screen reading started
+2025-09-21 21:33:31,949 - automation_engine - INFO - Starting automation loop
+2025-09-21 21:33:31,949 - automation_engine - INFO - Automation engine started with 30s interval
+2025-09-21 21:33:32,008 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:33:34,702 - ocr_processor - INFO - Extracted 1809 characters of text
+2025-09-21 21:33:34,741 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:33:34,745 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:33:34,746 - ai_integration - ERROR - AI query failed: No module named 'requests'
+2025-09-21 21:33:34,748 - automation_engine - INFO - Got answer for: Oiae\oe(On Oe@!4O1OO!He!IOa!Ge1Oe IG)o IGolae!OO1O...
+2025-09-21 21:34:05,405 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:34:08,134 - ocr_processor - INFO - Extracted 1981 characters of text
+2025-09-21 21:34:08,171 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:34:08,180 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:34:08,182 - ai_integration - ERROR - AI query failed: No module named 'requests'
+2025-09-21 21:34:08,183 - automation_engine - INFO - Got answer for: O@e!oe)O5/(OO!2O19O!DO1Oo!Oe IOo!Qo!Go!oe!@O!1Qo!O...
+2025-09-21 21:34:38,808 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:34:40,799 - ocr_processor - INFO - Extracted 994 characters of text
+2025-09-21 21:34:40,815 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:34:40,823 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:34:42,634 - automation_engine - INFO - Got answer for: @Ge Bejonl Go2O1/OO!Do!Ov1oe1Oe!Ge!\Geioe\Ov!Go!OO...
+2025-09-21 21:35:13,281 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:35:15,405 - ocr_processor - INFO - Extracted 1123 characters of text
+2025-09-21 21:35:15,423 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:35:15,429 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:35:17,075 - automation_engine - INFO - Got answer for: O(@e1Oe)O8/(Oe!%O1Od!DO1Geo!Ge1Oe!Qo!Geo!Ge!@o1Qo!...
+2025-09-21 21:35:26,055 - __main__ - INFO - ==================================================
+2025-09-21 21:35:26,055 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 21:35:26,055 - __main__ - INFO - ==================================================
+2025-09-21 21:35:26,055 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 21:35:26,143 - ocr_processor - INFO - Using configured Tesseract: C:\Program Files\Tesseract-OCR\tesseract.exe
+2025-09-21 21:35:26,560 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 21:35:26,923 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 21:35:26,923 - ai_integration - INFO - Google Gemini initialized
+2025-09-21 21:35:26,923 - __main__ - INFO - Application initialized successfully
+2025-09-21 21:35:26,924 - __main__ - INFO - Starting GUI...
+2025-09-21 21:35:26,924 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 21:37:50,667 - gui - INFO - Screen reading started
+2025-09-21 21:37:50,668 - automation_engine - INFO - Starting automation loop
+2025-09-21 21:37:50,668 - automation_engine - INFO - Automation engine started with 30s interval
+2025-09-21 21:37:50,722 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:37:52,564 - ocr_processor - INFO - Extracted 1021 characters of text
+2025-09-21 21:37:52,584 - question_detector - INFO - Detected 0 questions
+2025-09-21 21:38:07,454 - gui - INFO - Screen reading stopped
+2025-09-21 21:38:07,479 - automation_engine - WARNING - Automation engine is not running
+2025-09-21 21:38:07,539 - automation_engine - INFO - Automation loop ended
+2025-09-21 21:38:12,462 - automation_engine - INFO - Automation engine stopped
+2025-09-21 21:39:15,796 - __main__ - INFO - ==================================================
+2025-09-21 21:39:15,796 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 21:39:15,796 - __main__ - INFO - ==================================================
+2025-09-21 21:39:15,797 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 21:39:15,879 - ocr_processor - INFO - Using configured Tesseract: C:\Program Files\Tesseract-OCR\tesseract.exe
+2025-09-21 21:39:16,281 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 21:39:16,644 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 21:39:16,644 - ai_integration - INFO - Google Gemini initialized
+2025-09-21 21:39:16,644 - __main__ - INFO - Application initialized successfully
+2025-09-21 21:39:16,644 - __main__ - INFO - Starting GUI...
+2025-09-21 21:39:16,644 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 21:39:50,607 - gui - INFO - Screen reading started
+2025-09-21 21:39:50,609 - automation_engine - INFO - Starting automation loop
+2025-09-21 21:39:50,609 - automation_engine - INFO - Automation engine started with 30s interval
+2025-09-21 21:39:50,687 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:39:52,959 - ocr_processor - INFO - Extracted 1290 characters of text
+2025-09-21 21:39:52,986 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:39:52,992 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:39:54,713 - automation_engine - INFO - Got answer for: ©) Gee I Dee) Ong (Bap I oar I OO! Yaw! Oas I Oo I...
+2025-09-21 21:40:25,278 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:40:28,826 - ocr_processor - INFO - Extracted 3456 characters of text
+2025-09-21 21:40:29,002 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:40:29,016 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:40:29,937 - automation_engine - INFO - Got answer for: OC) dee See) On oe I ear 1 Ono! De! Oe I Oc I Oaw ...
+2025-09-21 21:41:00,535 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:41:03,336 - ocr_processor - INFO - Extracted 1976 characters of text
+2025-09-21 21:41:03,406 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:41:03,430 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:41:04,079 - automation_engine - INFO - Got answer for: lo J@oloajon lon] oa[Oo Hoel Oo] Oc [Oe!Ge IBol Oe...
+2025-09-21 21:41:34,666 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:41:39,773 - ocr_processor - INFO - Extracted 4728 characters of text
+2025-09-21 21:41:40,075 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:41:40,132 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:41:41,801 - automation_engine - INFO - Got answer for: QO em exo co © 9 Ww AH a. Pempaxsp Ge SCG Sl % © °...
+2025-09-21 21:42:12,389 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:42:17,395 - ocr_processor - INFO - Extracted 4464 characters of text
+2025-09-21 21:42:17,677 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:42:17,717 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:42:19,385 - automation_engine - INFO - Got answer for: QO em exo co © 9 Ww AH a. Pempaxsp Ge SCG Sl % © °...
+2025-09-21 21:42:49,992 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:42:52,582 - ocr_processor - INFO - Extracted 1828 characters of text
+2025-09-21 21:42:52,629 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:42:52,656 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:42:54,301 - automation_engine - INFO - Got answer for: I ny, ) O o P ceo ap @ ap ta a> @ O Penman Ge 2O 6...
+2025-09-21 21:43:07,739 - __main__ - INFO - ==================================================
+2025-09-21 21:43:07,739 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 21:43:07,739 - __main__ - INFO - ==================================================
+2025-09-21 21:43:07,739 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 21:43:07,841 - ocr_processor - INFO - Using configured Tesseract: C:\Program Files\Tesseract-OCR\tesseract.exe
+2025-09-21 21:43:08,258 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 21:43:08,631 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 21:43:08,631 - ai_integration - INFO - Google Gemini initialized
+2025-09-21 21:43:08,631 - __main__ - INFO - Application initialized successfully
+2025-09-21 21:43:08,632 - __main__ - INFO - Starting GUI...
+2025-09-21 21:43:08,632 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 21:43:39,918 - gui - INFO - Screen reading started
+2025-09-21 21:43:39,919 - automation_engine - INFO - Starting automation loop
+2025-09-21 21:43:39,919 - automation_engine - INFO - Automation engine started with 30s interval
+2025-09-21 21:43:39,979 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:43:41,168 - ocr_processor - INFO - Extracted 564 characters of text
+2025-09-21 21:43:41,183 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:43:41,188 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:43:44,294 - automation_engine - INFO - Got answer for: Dail - . “4 unm = pb =f at 7 hea @ "1 Gc. #oie hoe...
+2025-09-21 21:44:14,970 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:44:16,944 - ocr_processor - INFO - Extracted 1483 characters of text
+2025-09-21 21:44:16,986 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:44:17,005 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:44:19,507 - automation_engine - INFO - Got answer for: - * OE s ot = = r 7 7 * hee @~e Bm O a ao] Lied @ ...
+2025-09-21 21:44:50,189 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:44:51,632 - ocr_processor - INFO - Extracted 910 characters of text
+2025-09-21 21:44:51,649 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:44:51,660 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:44:54,014 - automation_engine - INFO - Got answer for: : we os = sere =F << beep * hee @ ~~ @ As] "he Coa...
+2025-09-21 21:45:24,599 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:45:26,192 - ocr_processor - INFO - Extracted 958 characters of text
+2025-09-21 21:45:26,209 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:45:26,222 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:45:28,394 - automation_engine - INFO - Got answer for: a ee ‘ms CU @ > OO @ oon > 4h ee Se ee a 2 2 ee oe...
+2025-09-21 21:45:58,956 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:46:00,574 - ocr_processor - INFO - Extracted 958 characters of text
+2025-09-21 21:46:00,594 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:46:00,611 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:46:02,794 - automation_engine - INFO - Got answer for: a ee ‘ms CU @ > OO @ oon > 4h ee Se ee a 2 2 ee oe...
+2025-09-21 21:46:33,361 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:46:34,941 - ocr_processor - INFO - Extracted 978 characters of text
+2025-09-21 21:46:34,961 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:46:34,976 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:46:37,027 - automation_engine - INFO - Got answer for: a ee ‘ms CU @ > OO @ oon > 4h ee Se ee a 2 2 ee oe...
+2025-09-21 21:47:07,694 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:47:09,296 - ocr_processor - INFO - Extracted 1019 characters of text
+2025-09-21 21:47:09,317 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:47:09,331 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:47:11,661 - automation_engine - INFO - Got answer for: a ee ‘ms CU @ > OO @ oon > 4h ee Se ee a 2 2 ee oe...
+2025-09-21 21:47:42,272 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:47:43,822 - ocr_processor - INFO - Extracted 1070 characters of text
+2025-09-21 21:47:43,847 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:47:43,863 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:47:47,031 - automation_engine - INFO - Got answer for: : we os = steree a <b * hee @-< B' Goan > 4h died ...
+2025-09-21 21:48:17,610 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:48:19,196 - ocr_processor - INFO - Extracted 1129 characters of text
+2025-09-21 21:48:19,221 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:48:19,237 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:48:21,412 - automation_engine - INFO - Got answer for: : we os = sere =F <= bee + hee @ - @ As] ‘he Coan ...
+2025-09-21 21:48:52,020 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:48:53,742 - ocr_processor - INFO - Extracted 1295 characters of text
+2025-09-21 21:48:53,772 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:48:53,786 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:48:55,836 - automation_engine - INFO - Got answer for: : o O we = sho =! + heap * hoe @ > @ A] "we O a > ...
+2025-09-21 21:49:26,430 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:49:27,910 - ocr_processor - INFO - Extracted 820 characters of text
+2025-09-21 21:49:27,925 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:49:27,935 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:49:30,064 - automation_engine - INFO - Got answer for: : © oa m op myx oo oy oe @zu+ G. # .: y : DB -«. B...
+2025-09-21 21:50:00,719 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:50:02,065 - ocr_processor - INFO - Extracted 834 characters of text
+2025-09-21 21:50:02,084 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:50:02,094 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:50:04,270 - automation_engine - INFO - Got answer for: : ou m op myx oo oy oe @zu+ G. # .: y : DB -«. Bs....
+2025-09-21 21:50:34,847 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:50:35,835 - ocr_processor - INFO - Extracted 370 characters of text
+2025-09-21 21:50:35,849 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:50:35,857 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:50:37,858 - automation_engine - INFO - Got answer for: . » » - - . - ot & * - Ld wr : @ ' ote e . @ * . @...
+2025-09-21 21:51:08,450 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:51:09,624 - ocr_processor - INFO - Extracted 508 characters of text
+2025-09-21 21:51:09,635 - question_detector - INFO - Detected 1 questions
+2025-09-21 21:51:09,641 - automation_engine - INFO - Detected 1 questions
+2025-09-21 21:51:11,699 - automation_engine - INFO - Got answer for: . ou = ue myx oo 64 ue @ue GG. ¥. » F e-. @. - # @...
+2025-09-21 21:51:42,297 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:51:44,213 - ocr_processor - INFO - Extracted 1412 characters of text
+2025-09-21 21:51:44,247 - question_detector - INFO - Detected 0 questions
+2025-09-21 21:52:14,422 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 21:52:16,404 - ocr_processor - INFO - Extracted 1266 characters of text
+2025-09-21 21:52:16,431 - question_detector - INFO - Detected 0 questions
+2025-09-21 21:52:34,904 - __main__ - INFO - ==================================================
+2025-09-21 21:52:34,904 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 21:52:34,904 - __main__ - INFO - ==================================================
+2025-09-21 21:52:34,904 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 21:52:35,000 - screen_capture - INFO - Window capture initialized
+2025-09-21 21:52:35,000 - screen_capture - INFO - Window capture initialized
+2025-09-21 21:52:35,000 - easyocr.easyocr - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2025-09-21 21:52:36,655 - enhanced_ocr - INFO - EasyOCR initialized successfully
+2025-09-21 21:52:36,657 - enhanced_ocr - WARNING - Tesseract not available: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-09-21 21:52:36,657 - ocr_processor - INFO - Enhanced OCR (EasyOCR) initialized
+2025-09-21 21:52:36,657 - ocr_processor - INFO - Using configured Tesseract: C:\Program Files\Tesseract-OCR\tesseract.exe
+2025-09-21 21:52:37,067 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 21:52:37,428 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 21:52:37,428 - ai_integration - INFO - Google Gemini initialized
+2025-09-21 21:52:37,428 - __main__ - INFO - Application initialized successfully
+2025-09-21 21:52:37,428 - __main__ - INFO - Starting GUI...
+2025-09-21 21:52:37,429 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 21:52:56,973 - gui - INFO - Screen reading started
+2025-09-21 21:52:56,975 - automation_engine - INFO - Starting automation loop
+2025-09-21 21:52:56,975 - automation_engine - INFO - Automation engine started with 30s interval
+2025-09-21 21:52:57,156 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 21:52:57,157 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 21:53:12,255 - enhanced_ocr - INFO - OCR completed in 15.10s with confidence 1.00
+2025-09-21 21:53:12,258 - ocr_processor - INFO - Enhanced OCR extracted 678 characters
+2025-09-21 21:53:12,266 - question_detector - INFO - Detected 3 questions
+2025-09-21 21:53:12,273 - automation_engine - INFO - Detected 3 questions
+2025-09-21 21:53:13,988 - automation_engine - INFO - Got answer for: Which of the Q Good URI Design Use spaces URI; URI...
+2025-09-21 21:53:17,457 - automation_engine - INFO - Got answer for: Clear Selection when Save & Proceed URIs Pick ONE ...
+2025-09-21 21:53:21,093 - automation_engine - INFO - Got answer for: Clear Selection when Save & Proceed URIs Pick ONE ...
+2025-09-21 21:53:51,795 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 21:53:51,796 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 21:54:03,171 - enhanced_ocr - INFO - OCR completed in 11.37s with confidence 1.00
+2025-09-21 21:54:03,172 - ocr_processor - INFO - Enhanced OCR extracted 663 characters
+2025-09-21 21:54:03,173 - question_detector - INFO - Detected 3 questions
+2025-09-21 21:54:03,179 - automation_engine - INFO - Detected 3 questions
+2025-09-21 21:54:05,938 - automation_engine - INFO - Got answer for: Which of the Q Good URI Design Use spaces URI; 37 ...
+2025-09-21 21:54:09,432 - automation_engine - INFO - Got answer for: Clear Selection when Save & Proceed URIs Pick ONE ...
+2025-09-21 21:54:13,072 - automation_engine - INFO - Got answer for: Clear Selection when Save & Proceed URIs Pick ONE ...
+2025-09-21 21:54:43,776 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 21:54:43,777 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 21:54:53,842 - enhanced_ocr - INFO - OCR completed in 10.06s with confidence 1.00
+2025-09-21 21:54:53,843 - ocr_processor - INFO - Enhanced OCR extracted 377 characters
+2025-09-21 21:54:53,847 - question_detector - INFO - Detected 2 questions
+2025-09-21 21:54:53,850 - automation_engine - INFO - Detected 2 questions
+2025-09-21 21:54:54,714 - automation_engine - INFO - Got answer for: Which of the tred Are you an expert on data struct...
+2025-09-21 21:54:57,083 - automation_engine - INFO - Got answer for: segment tree Pick ONE option stack Clear Selection...
+2025-09-21 21:55:19,217 - gui - INFO - Screen reading stopped
+2025-09-21 21:55:19,234 - automation_engine - WARNING - Automation engine is not running
+2025-09-21 21:55:19,274 - automation_engine - INFO - Automation loop ended
+2025-09-21 21:55:24,218 - automation_engine - INFO - Automation engine stopped
+2025-09-21 22:01:09,835 - __main__ - INFO - ==================================================
+2025-09-21 22:01:09,836 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 22:01:09,836 - __main__ - INFO - ==================================================
+2025-09-21 22:01:09,836 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 22:01:09,939 - window_capture - INFO - Site-specific optimizers initialized
+2025-09-21 22:01:09,939 - screen_capture - INFO - Window capture initialized
+2025-09-21 22:01:09,939 - window_capture - INFO - Site-specific optimizers initialized
+2025-09-21 22:01:09,940 - screen_capture - INFO - Window capture initialized
+2025-09-21 22:01:09,940 - easyocr.easyocr - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2025-09-21 22:01:11,661 - enhanced_ocr - INFO - EasyOCR initialized successfully
+2025-09-21 22:01:11,663 - enhanced_ocr - WARNING - Tesseract not available: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-09-21 22:01:11,663 - ocr_processor - INFO - Enhanced OCR (EasyOCR) initialized
+2025-09-21 22:01:11,663 - ocr_processor - INFO - Using configured Tesseract: C:\Program Files\Tesseract-OCR\tesseract.exe
+2025-09-21 22:01:12,110 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 22:01:12,482 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 22:01:12,482 - ai_integration - INFO - Google Gemini initialized
+2025-09-21 22:01:12,482 - automation_engine - INFO - URL detector initialized for site-specific optimizations
+2025-09-21 22:01:12,482 - __main__ - INFO - Application initialized successfully
+2025-09-21 22:01:12,483 - __main__ - INFO - Starting GUI...
+2025-09-21 22:01:12,483 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 22:01:24,856 - gui - INFO - Screen reading started
+2025-09-21 22:01:24,858 - automation_engine - INFO - Starting automation loop
+2025-09-21 22:01:24,858 - automation_engine - INFO - Automation engine started with 30s interval
+2025-09-21 22:01:24,866 - url_detector - INFO - Detected hackerrank from title: HackerRank Question - Google Chrome
+2025-09-21 22:01:24,871 - url_detector - INFO - Found HackerRank window: HackerRank Question - Google Chrome
+2025-09-21 22:01:24,874 - window_capture - INFO - Using HackerRank-specific window
+2025-09-21 22:01:25,073 - window_capture - INFO - Applying HackerRank-specific optimizations
+2025-09-21 22:01:25,088 - hackerrank_optimizer - INFO - Detected HackerRank dark theme
+2025-09-21 22:01:25,096 - hackerrank_optimizer - INFO - Extracted HackerRank question area: (1032, 1493, 3)
+2025-09-21 22:01:25,151 - hackerrank_optimizer - INFO - Applied HackerRank-specific optimizations
+2025-09-21 22:01:25,152 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:01:25,161 - screen_capture - INFO - Browser content captured: (1493, 1032)
+2025-09-21 22:01:32,460 - ocr_processor - INFO - Tesseract extracted 125 characters of text
+2025-09-21 22:01:32,469 - question_detector - INFO - Detected 2 questions
+2025-09-21 22:01:32,475 - automation_engine - INFO - Detected 2 questions
+2025-09-21 22:01:34,947 - automation_engine - INFO - Got answer for: 31 Wilt of leu lo owing dula slrucduroe oot orga [...
+2025-09-21 22:01:37,912 - automation_engine - INFO - Got answer for: 31 Wilt of leu lo owing dula slrucduroe oot orga [...
+2025-09-21 22:02:08,424 - url_detector - INFO - Detected hackerrank from title: HackerRank Question - Google Chrome
+2025-09-21 22:02:08,424 - automation_engine - INFO - Detected site: hackerrank
+2025-09-21 22:02:08,428 - url_detector - INFO - Detected hackerrank from title: HackerRank Question - Google Chrome
+2025-09-21 22:02:08,433 - url_detector - INFO - Found HackerRank window: HackerRank Question - Google Chrome
+2025-09-21 22:02:08,435 - window_capture - INFO - Using HackerRank-specific window
+2025-09-21 22:02:08,610 - window_capture - INFO - Applying HackerRank-specific optimizations
+2025-09-21 22:02:08,620 - hackerrank_optimizer - INFO - Detected HackerRank dark theme
+2025-09-21 22:02:08,626 - hackerrank_optimizer - INFO - Extracted HackerRank question area: (1032, 1493, 3)
+2025-09-21 22:02:08,677 - hackerrank_optimizer - INFO - Applied HackerRank-specific optimizations
+2025-09-21 22:02:08,678 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:02:08,680 - screen_capture - INFO - Browser content captured: (1493, 1032)
+2025-09-21 22:02:14,277 - ocr_processor - INFO - Tesseract extracted 125 characters of text
+2025-09-21 22:02:14,281 - question_detector - INFO - Detected 2 questions
+2025-09-21 22:02:14,284 - automation_engine - INFO - Detected 2 questions
+2025-09-21 22:02:16,326 - automation_engine - INFO - Got answer for: 31 Wilt of leu lo owing dula slrucduroe oot orga [...
+2025-09-21 22:02:18,035 - automation_engine - INFO - Got answer for: 31 Wilt of leu lo owing dula slrucduroe oot orga [...
+2025-09-21 22:02:48,615 - url_detector - INFO - Detected hackerrank from title: HackerRank Question - Google Chrome
+2025-09-21 22:02:48,617 - url_detector - INFO - Found HackerRank window: HackerRank Question - Google Chrome
+2025-09-21 22:02:48,618 - window_capture - INFO - Using HackerRank-specific window
+2025-09-21 22:02:48,620 - window_capture - ERROR - Failed to capture browser window: (0, 'SetForegroundWindow', 'No error message is available')
+2025-09-21 22:02:48,623 - screen_capture - WARNING - Browser capture failed, falling back to full screen
+2025-09-21 22:02:48,687 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 22:03:09,500 - enhanced_ocr - INFO - OCR completed in 20.81s with confidence 1.00
+2025-09-21 22:03:09,501 - ocr_processor - INFO - Enhanced OCR extracted 3767 characters
+2025-09-21 22:03:09,624 - question_detector - INFO - Detected 2 questions
+2025-09-21 22:03:09,630 - automation_engine - INFO - Detected 2 questions
+2025-09-21 22:03:11,584 - automation_engine - INFO - Got answer for: Which of the following data structures can erase f...
+2025-09-21 22:03:14,176 - automation_engine - INFO - Got answer for: Recent File reply question Help deque Edit Walkthr...
+2025-09-21 22:03:44,701 - url_detector - INFO - Detected hackerrank from title: HackerRank Question - Google Chrome
+2025-09-21 22:03:44,703 - url_detector - INFO - Found HackerRank window: HackerRank Question - Google Chrome
+2025-09-21 22:03:44,704 - window_capture - INFO - Using HackerRank-specific window
+2025-09-21 22:03:44,708 - window_capture - ERROR - Failed to capture browser window: (0, 'SetForegroundWindow', 'No error message is available')
+2025-09-21 22:03:44,710 - screen_capture - WARNING - Browser capture failed, falling back to full screen
+2025-09-21 22:03:44,769 - screen_capture - INFO - Screenshot captured: (3440, 1440)
+2025-09-21 22:03:55,307 - __main__ - INFO - ==================================================
+2025-09-21 22:03:55,308 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 22:03:55,308 - __main__ - INFO - ==================================================
+2025-09-21 22:03:55,308 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 22:03:55,392 - screen_capture - INFO - Window capture initialized
+2025-09-21 22:03:55,392 - screen_capture - INFO - Window capture initialized
+2025-09-21 22:03:55,393 - easyocr.easyocr - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2025-09-21 22:03:57,022 - enhanced_ocr - INFO - EasyOCR initialized successfully
+2025-09-21 22:03:57,024 - enhanced_ocr - WARNING - Tesseract not available: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-09-21 22:03:57,024 - ocr_processor - INFO - Enhanced OCR (EasyOCR) initialized
+2025-09-21 22:03:57,024 - ocr_processor - INFO - Using configured Tesseract: C:\Program Files\Tesseract-OCR\tesseract.exe
+2025-09-21 22:03:57,436 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 22:03:57,798 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 22:03:57,798 - ai_integration - INFO - Google Gemini initialized
+2025-09-21 22:03:57,798 - __main__ - INFO - Application initialized successfully
+2025-09-21 22:03:57,798 - __main__ - INFO - Starting GUI...
+2025-09-21 22:03:57,799 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 22:05:13,106 - gui - INFO - Screen reading started
+2025-09-21 22:05:13,108 - automation_engine - INFO - Starting automation loop
+2025-09-21 22:05:13,108 - automation_engine - INFO - Automation engine started with 30s interval
+2025-09-21 22:05:13,293 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:05:13,294 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:05:24,580 - enhanced_ocr - INFO - OCR completed in 11.28s with confidence 1.00
+2025-09-21 22:05:24,581 - ocr_processor - INFO - Enhanced OCR extracted 221 characters
+2025-09-21 22:05:24,583 - question_detector - INFO - Detected 1 questions
+2025-09-21 22:05:24,588 - automation_engine - INFO - Detected 1 questions
+2025-09-21 22:05:26,652 - automation_engine - INFO - Got answer for: What is the value of the variable z in the stateme...
+2025-09-21 22:05:57,328 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:05:57,328 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:06:07,336 - enhanced_ocr - INFO - OCR completed in 10.01s with confidence 1.00
+2025-09-21 22:06:07,336 - ocr_processor - INFO - Enhanced OCR extracted 237 characters
+2025-09-21 22:06:07,340 - question_detector - INFO - Detected 1 questions
+2025-09-21 22:06:07,343 - automation_engine - INFO - Detected 1 questions
+2025-09-21 22:06:09,424 - automation_engine - INFO - Got answer for: What is the value of the variable z in the stateme...
+2025-09-21 22:06:40,149 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:06:40,150 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:06:50,832 - enhanced_ocr - INFO - OCR completed in 10.68s with confidence 1.00
+2025-09-21 22:06:50,833 - ocr_processor - INFO - Enhanced OCR extracted 572 characters
+2025-09-21 22:06:50,839 - question_detector - INFO - Detected 2 questions
+2025-09-21 22:06:50,842 - automation_engine - INFO - Detected 2 questions
+2025-09-21 22:06:53,060 - automation_engine - INFO - Got answer for: 12 21 Finally 2O 13 22 Pick ONE option 19 int 16 1...
+2025-09-21 22:06:56,274 - automation_engine - INFO - Got answer for: 12 21 Finally 2O 13 22 Pick ONE option 19 int 16 1...
+2025-09-21 22:07:26,988 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:07:26,988 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:07:37,572 - enhanced_ocr - INFO - OCR completed in 10.58s with confidence 1.00
+2025-09-21 22:07:37,573 - ocr_processor - INFO - Enhanced OCR extracted 586 characters
+2025-09-21 22:07:37,579 - question_detector - INFO - Detected 2 questions
+2025-09-21 22:07:37,582 - automation_engine - INFO - Detected 2 questions
+2025-09-21 22:07:39,701 - automation_engine - INFO - Got answer for: 12 21 Finally 2O 13 22 Pick ONE option 19 int 16 1...
+2025-09-21 22:07:42,921 - automation_engine - INFO - Got answer for: 12 21 Finally 2O 13 22 Pick ONE option 19 int 16 1...
+2025-09-21 22:08:13,605 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:08:13,606 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:08:24,357 - enhanced_ocr - INFO - OCR completed in 10.75s with confidence 1.00
+2025-09-21 22:08:24,357 - ocr_processor - INFO - Enhanced OCR extracted 586 characters
+2025-09-21 22:08:24,363 - question_detector - INFO - Detected 2 questions
+2025-09-21 22:08:24,367 - automation_engine - INFO - Detected 2 questions
+2025-09-21 22:08:25,521 - automation_engine - INFO - Got answer for: 12 21 Finally 2O 13 22 Pick ONE option 19 int 16 1...
+2025-09-21 22:08:28,360 - automation_engine - INFO - Got answer for: 12 21 Finally 2O 13 22 Pick ONE option 19 int 16 1...
+2025-09-21 22:08:59,057 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:08:59,057 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:09:10,554 - enhanced_ocr - INFO - OCR completed in 11.49s with confidence 1.00
+2025-09-21 22:09:10,555 - ocr_processor - INFO - Enhanced OCR extracted 842 characters
+2025-09-21 22:09:10,558 - question_detector - INFO - Detected 3 questions
+2025-09-21 22:09:10,561 - automation_engine - INFO - Detected 3 questions
+2025-09-21 22:09:12,788 - automation_engine - INFO - Got answer for: Which of the following statements are true regardi...
+2025-09-21 22:09:15,703 - automation_engine - INFO - Got answer for: Bird 12 21 Platypus 2O 22 Pick ONE option 13 19 16...
+2025-09-21 22:09:18,611 - automation_engine - INFO - Got answer for: Bird 12 21 Platypus 2O 22 Pick ONE option 13 19 16...
+2025-09-21 22:09:49,347 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:09:49,347 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:10:00,410 - enhanced_ocr - INFO - OCR completed in 11.06s with confidence 1.00
+2025-09-21 22:10:00,411 - ocr_processor - INFO - Enhanced OCR extracted 843 characters
+2025-09-21 22:10:00,413 - question_detector - INFO - Detected 3 questions
+2025-09-21 22:10:00,417 - automation_engine - INFO - Detected 3 questions
+2025-09-21 22:10:03,570 - automation_engine - INFO - Got answer for: Which of the following statements are true regardi...
+2025-09-21 22:10:05,488 - automation_engine - INFO - Got answer for: Bird 12 21 Platypus 2O 22 Pick ONE option 13 19 16...
+2025-09-21 22:10:08,948 - automation_engine - INFO - Got answer for: Bird 12 21 Platypus 2O 22 Pick ONE option 13 19 16...
+2025-09-21 22:10:39,640 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:10:39,641 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:10:51,312 - enhanced_ocr - INFO - OCR completed in 11.67s with confidence 1.00
+2025-09-21 22:10:51,312 - ocr_processor - INFO - Enhanced OCR extracted 841 characters
+2025-09-21 22:10:51,314 - question_detector - INFO - Detected 3 questions
+2025-09-21 22:10:51,319 - automation_engine - INFO - Detected 3 questions
+2025-09-21 22:10:52,610 - automation_engine - INFO - Got answer for: Which of the following statements are true regardi...
+2025-09-21 22:10:55,532 - automation_engine - INFO - Got answer for: Bird 12 21 Platypus Clear Selection 2O 22 Pick ONE...
+2025-09-21 22:10:58,305 - automation_engine - INFO - Got answer for: Bird 12 21 Platypus Clear Selection 2O 22 Pick ONE...
+2025-09-21 22:11:29,008 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:11:29,008 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:11:39,107 - enhanced_ocr - INFO - OCR completed in 10.10s with confidence 1.00
+2025-09-21 22:11:39,108 - ocr_processor - INFO - Enhanced OCR extracted 444 characters
+2025-09-21 22:11:39,111 - question_detector - INFO - Detected 3 questions
+2025-09-21 22:11:39,114 - automation_engine - INFO - Detected 3 questions
+2025-09-21 22:11:41,030 - automation_engine - INFO - Got answer for: 12 21 2O 4 22 Pick ONE option 19 16 17 Clear Selec...
+2025-09-21 22:11:43,386 - automation_engine - INFO - Got answer for: Which of the Throwable 11 Runtime Exception Root C...
+2025-09-21 22:11:45,802 - automation_engine - INFO - Got answer for: 12 21 2O 4 22 Pick ONE option 19 16 17 Clear Selec...
+2025-09-21 22:12:16,532 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:12:16,532 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:12:27,222 - enhanced_ocr - INFO - OCR completed in 10.69s with confidence 1.00
+2025-09-21 22:12:27,222 - ocr_processor - INFO - Enhanced OCR extracted 372 characters
+2025-09-21 22:12:27,224 - question_detector - INFO - Detected 2 questions
+2025-09-21 22:12:27,228 - automation_engine - INFO - Detected 2 questions
+2025-09-21 22:12:29,093 - automation_engine - INFO - Got answer for: which of the following? Pick ONEoption lear Select...
+2025-09-21 22:12:30,212 - automation_engine - INFO - Got answer for: double 12 21 2O 22 Pick ONE option 19 16 17 Clear ...
+2025-09-21 22:13:00,889 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:13:00,889 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:13:11,326 - enhanced_ocr - INFO - OCR completed in 10.43s with confidence 1.00
+2025-09-21 22:13:11,326 - ocr_processor - INFO - Enhanced OCR extracted 734 characters
+2025-09-21 22:13:11,329 - question_detector - INFO - Detected 3 questions
+2025-09-21 22:13:11,333 - automation_engine - INFO - Detected 3 questions
+2025-09-21 22:13:12,965 - automation_engine - INFO - Got answer for: Which of the statements is true about Array List a...
+2025-09-21 22:13:15,118 - automation_engine - INFO - Got answer for: Java Collections 12 21 2O 22 Pick ONE option 19 16...
+2025-09-21 22:13:16,713 - automation_engine - INFO - Got answer for: Java Collections 12 21 2O 22 Pick ONE option 19 16...
+2025-09-21 22:13:47,410 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:13:47,411 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:13:58,166 - enhanced_ocr - INFO - OCR completed in 10.75s with confidence 1.00
+2025-09-21 22:13:58,166 - ocr_processor - INFO - Enhanced OCR extracted 525 characters
+2025-09-21 22:13:58,169 - question_detector - INFO - Detected 3 questions
+2025-09-21 22:13:58,173 - automation_engine - INFO - Detected 3 questions
+2025-09-21 22:14:00,779 - automation_engine - INFO - Got answer for: 2O 12 21 13 22 Pick ONE option 19 int rank 16 2O; ...
+2025-09-21 22:14:02,921 - automation_engine - INFO - Got answer for: What is the output of this program? Java Packages ...
+2025-09-21 22:14:05,064 - automation_engine - INFO - Got answer for: 2O 12 21 13 22 Pick ONE option 19 int rank 16 2O; ...
+2025-09-21 22:14:35,762 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:14:35,762 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:14:46,135 - enhanced_ocr - INFO - OCR completed in 10.37s with confidence 1.00
+2025-09-21 22:14:46,136 - ocr_processor - INFO - Enhanced OCR extracted 539 characters
+2025-09-21 22:14:46,141 - question_detector - INFO - Detected 3 questions
+2025-09-21 22:14:46,145 - automation_engine - INFO - Detected 3 questions
+2025-09-21 22:14:47,748 - automation_engine - INFO - Got answer for: 2O 12 21 13 22 Pick ONE option 19 int rank 16 2O; ...
+2025-09-21 22:14:49,893 - automation_engine - INFO - Got answer for: What is the output of this program? Java Packages ...
+2025-09-21 22:14:52,027 - automation_engine - INFO - Got answer for: 2O 12 21 13 22 Pick ONE option 19 int rank 16 2O; ...
+2025-09-21 22:15:22,724 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:15:22,725 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:15:37,447 - enhanced_ocr - INFO - OCR completed in 14.72s with confidence 1.00
+2025-09-21 22:15:37,448 - ocr_processor - INFO - Enhanced OCR extracted 1905 characters
+2025-09-21 22:15:37,482 - question_detector - INFO - Detected 2 questions
+2025-09-21 22:15:37,486 - automation_engine - INFO - Detected 2 questions
+2025-09-21 22:15:38,112 - automation_engine - INFO - Got answer for: 123 12 21 @Autowired 2O 22 16 Pick ONE option 13 1...
+2025-09-21 22:15:39,254 - automation_engine - INFO - Got answer for: 123 12 21 @Autowired 2O 22 16 Pick ONE option 13 1...
+2025-09-21 22:15:44,425 - gui - INFO - Screen reading stopped
+2025-09-21 22:15:44,435 - automation_engine - WARNING - Automation engine is not running
+2025-09-21 22:15:44,486 - automation_engine - INFO - Automation loop ended
+2025-09-21 22:15:49,439 - automation_engine - INFO - Automation engine stopped
+2025-09-21 22:19:30,411 - __main__ - INFO - ==================================================
+2025-09-21 22:19:30,411 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 22:19:30,411 - __main__ - INFO - ==================================================
+2025-09-21 22:19:30,411 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 22:19:30,499 - screen_capture - INFO - Window capture initialized
+2025-09-21 22:19:30,499 - screen_capture - INFO - Window capture initialized
+2025-09-21 22:19:30,500 - easyocr.easyocr - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2025-09-21 22:19:32,167 - enhanced_ocr - INFO - EasyOCR initialized successfully
+2025-09-21 22:19:32,169 - enhanced_ocr - WARNING - Tesseract not available: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-09-21 22:19:32,169 - ocr_processor - INFO - Enhanced OCR (EasyOCR) initialized
+2025-09-21 22:19:32,169 - ocr_processor - INFO - Using configured Tesseract: C:\Program Files\Tesseract-OCR\tesseract.exe
+2025-09-21 22:19:32,562 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 22:19:32,921 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 22:19:32,922 - ai_integration - INFO - Google Gemini initialized
+2025-09-21 22:19:32,922 - __main__ - INFO - Application initialized successfully
+2025-09-21 22:19:32,922 - __main__ - INFO - Starting GUI...
+2025-09-21 22:19:32,922 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 22:29:23,421 - gui - INFO - Screen reading started
+2025-09-21 22:29:23,424 - automation_engine - INFO - Starting automation loop
+2025-09-21 22:29:23,424 - automation_engine - INFO - Automation engine started with 30s interval
+2025-09-21 22:29:23,618 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:29:23,619 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:29:35,233 - enhanced_ocr - INFO - OCR completed in 11.61s with confidence 1.00
+2025-09-21 22:29:35,234 - ocr_processor - INFO - Enhanced OCR extracted 713 characters
+2025-09-21 22:29:35,237 - question_detector - INFO - Detected 4 questions
+2025-09-21 22:29:35,241 - automation_engine - INFO - Detected 4 questions
+2025-09-21 22:29:37,441 - automation_engine - INFO - Got answer for: 2O Pick ONE option creates Clear Selection Save & ...
+2025-09-21 22:29:40,257 - automation_engine - INFO - Got answer for: Which of the stub to call Mockito Mock Spy Which o...
+2025-09-21 22:29:42,398 - ai_integration - WARNING - Gemini rate limit exceeded (429). Switch to Claude or OpenAI.
+2025-09-21 22:29:42,403 - automation_engine - INFO - Got answer for: 2O Pick ONE option creates Clear Selection Save & ...
+2025-09-21 22:29:44,542 - ai_integration - WARNING - Gemini rate limit exceeded (429). Switch to Claude or OpenAI.
+2025-09-21 22:29:44,543 - automation_engine - INFO - Got answer for: 2O Pick ONE option creates Clear Selection Save & ...
+2025-09-21 22:30:15,483 - window_capture - INFO - Captured browser content: 2297x1289 from chrome.exe
+2025-09-21 22:30:15,483 - screen_capture - INFO - Browser content captured: (2297, 1289)
+2025-09-21 22:30:26,002 - enhanced_ocr - INFO - OCR completed in 10.52s with confidence 1.00
+2025-09-21 22:30:26,003 - ocr_processor - INFO - Enhanced OCR extracted 667 characters
+2025-09-21 22:30:26,008 - question_detector - INFO - Detected 1 questions
+2025-09-21 22:30:26,011 - automation_engine - INFO - Detected 1 questions
+2025-09-21 22:30:27,701 - ai_integration - WARNING - Gemini rate limit exceeded (429). Switch to Claude or OpenAI.
+2025-09-21 22:30:27,702 - automation_engine - INFO - Got answer for: Select the expressions that cause AS transactions ...
+2025-09-21 22:30:31,672 - gui - INFO - Screen reading stopped
+2025-09-21 22:30:31,710 - automation_engine - WARNING - Automation engine is not running
+2025-09-21 22:30:31,731 - automation_engine - INFO - Automation loop ended
+2025-09-21 22:30:36,687 - automation_engine - INFO - Automation engine stopped
+2025-09-21 22:32:29,097 - __main__ - INFO - ==================================================
+2025-09-21 22:32:29,098 - __main__ - INFO - AI Screen Reader Starting
+2025-09-21 22:32:29,098 - __main__ - INFO - ==================================================
+2025-09-21 22:32:29,098 - __main__ - INFO - Initializing AI Screen Reader...
+2025-09-21 22:32:29,177 - screen_capture - INFO - Window capture initialized
+2025-09-21 22:32:29,177 - screen_capture - INFO - Window capture initialized
+2025-09-21 22:32:29,177 - easyocr.easyocr - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2025-09-21 22:32:30,807 - enhanced_ocr - INFO - EasyOCR initialized successfully
+2025-09-21 22:32:30,809 - enhanced_ocr - WARNING - Tesseract not available: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-09-21 22:32:30,809 - ocr_processor - INFO - Enhanced OCR (EasyOCR) initialized
+2025-09-21 22:32:30,809 - ocr_processor - INFO - Using configured Tesseract: C:\Program Files\Tesseract-OCR\tesseract.exe
+2025-09-21 22:32:31,197 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 22:32:31,563 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 22:32:31,563 - ai_integration - INFO - Google Gemini initialized
+2025-09-21 22:32:31,563 - __main__ - INFO - Application initialized successfully
+2025-09-21 22:32:31,564 - __main__ - INFO - Starting GUI...
+2025-09-21 22:32:31,564 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 22:38:41,901 - __main__ - INFO - Cleaning up...
+2025-09-21 22:38:41,902 - automation_engine - WARNING - Automation engine is not running
+2025-09-21 22:38:41,902 - __main__ - INFO - Cleanup completed
+2025-09-21 22:38:41,902 - __main__ - INFO - AI Screen Reader Exiting

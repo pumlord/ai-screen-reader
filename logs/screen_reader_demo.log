@@ -1,0 +1,21 @@
+2025-09-21 21:05:39,555 - __main__ - INFO - ============================================================
+2025-09-21 21:05:39,555 - __main__ - INFO - AI SCREEN READER - DEMO MODE
+2025-09-21 21:05:39,556 - __main__ - INFO - ============================================================
+2025-09-21 21:05:39,556 - __main__ - INFO - 
+2025-09-21 21:05:39,564 - __main__ - INFO - 
+2025-09-21 21:05:39,569 - __main__ - INFO - 
+2025-09-21 21:05:39,569 - __main__ - INFO - Initializing AI Screen Reader - DEMO MODE
+2025-09-21 21:05:40,074 - ai_integration - INFO - OpenAI client initialized
+2025-09-21 21:05:40,433 - ai_integration - INFO - Anthropic client initialized
+2025-09-21 21:05:40,435 - __main__ - INFO - Demo application initialized successfully
+2025-09-21 21:05:40,436 - __main__ - INFO - Starting DEMO GUI...
+2025-09-21 21:05:40,436 - __main__ - INFO - Features available:
+2025-09-21 21:05:40,436 - __main__ - INFO - - Screen capture: YES
+2025-09-21 21:05:40,436 - __main__ - INFO - - OCR text extraction: YES (if Tesseract found)
+2025-09-21 21:05:40,437 - __main__ - INFO - - Question detection: YES
+2025-09-21 21:05:40,437 - __main__ - INFO - - AI answers: DEMO (sample answers)
+2025-09-21 21:05:40,437 - gui - INFO - Starting AI Screen Reader GUI
+2025-09-21 21:28:28,674 - __main__ - INFO - Cleaning up demo...
+2025-09-21 21:28:28,675 - automation_engine - WARNING - Automation engine is not running
+2025-09-21 21:28:28,675 - __main__ - INFO - Demo cleanup completed
+2025-09-21 21:28:28,675 - __main__ - INFO - AI Screen Reader Demo Exiting
